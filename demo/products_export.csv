@@ -1,0 +1,21 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Compare At Price,Image Src,Image Alt Text,SEO Title,SEO Description,Status
+rose-lawn-3pc,Rose Garden Lawn 3 Piece,<p>3 pc lawn suit</p>,Noor Apparel,Unstitched,"fabric:lawn, pieces:3, dupatta:chiffon, embroidered, summer, colour:pink",TRUE,Size,One size,ROSE-LAWN--1,4990,5990,https://example.com/images/rose-lawn-3pc.jpg,,,,active
+midnight-khaddar-2pc,Midnight Khaddar 2 Piece,,Noor Apparel,Unstitched,"fabric:khaddar, pieces:2, winter, colour:navy blue, printed",TRUE,Size,One size,MIDNIGHT-K-1,3790,,https://example.com/images/midnight-khaddar-2pc.jpg,,,,active
+ivory-chiffon-formal,Ivory Chiffon Formal,<p>Formal dress</p>,Noor Apparel,Formal,"fabric:chiffon, embroidered, hand work, wedding, colour:ivory, lining included",TRUE,Size,S,IVORY-CHIF-1,18500,,https://example.com/images/ivory-chiffon-formal.jpg,,,,active
+ivory-chiffon-formal,,,,,,,,M,IVORY-CHIF-2,18500,,,,,,
+ivory-chiffon-formal,,,,,,,,L,IVORY-CHIF-3,18500,,,,,,
+basic-cotton-kurta-black,Basic Cotton Kurta - Black,<p>kurta</p>,Noor Apparel,Ready to Wear,"fabric:cotton, everyday, colour:black, straight cut",TRUE,Size,XS,BASIC-COTT-1,2490,2990,https://example.com/images/basic-cotton-kurta-black.jpg,,,,active
+basic-cotton-kurta-black,,,,,,,,S,BASIC-COTT-2,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,M,BASIC-COTT-3,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,L,BASIC-COTT-4,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,XL,BASIC-COTT-5,2490,2990,,,,,
+sunset-printed-shirt,Sunset Printed Shirt,,Noor Apparel,Ready to Wear,"fabric:linen, printed, colour:orange, summer, 1 piece",TRUE,Size,S,SUNSET-PRI-1,2990,,https://example.com/images/sunset-printed-shirt.jpg,,,,active
+sunset-printed-shirt,,,,,,,,M,SUNSET-PRI-2,2990,,,,,,
+sunset-printed-shirt,,,,,,,,L,SUNSET-PRI-3,2990,,,,,,
+emerald-velvet-shawl,Emerald Velvet Shawl,<p>shawl</p>,Noor Apparel,Accessories,"fabric:velvet, winter, colour:emerald green, embroidered border",TRUE,Size,One size,EMERALD-VE-1,6500,,https://example.com/images/emerald-velvet-shawl.jpg,,,,active
+kids-eid-frock-pink,Kids Eid Frock - Pink,<p>frock for girls</p>,Noor Apparel,Kids,"fabric:cotton silk, eid, age:3-8 years, colour:pink, embroidered",TRUE,Size,3-4Y,KIDS-EID-F-1,3290,,https://example.com/images/kids-eid-frock-pink.jpg,,,,active
+kids-eid-frock-pink,,,,,,,,5-6Y,KIDS-EID-F-2,3290,,,,,,
+kids-eid-frock-pink,,,,,,,,7-8Y,KIDS-EID-F-3,3290,,,,,,
+men-wash-wear-grey,Men's Wash & Wear Suit - Grey,,Noor Apparel,Men,"fabric:wash and wear, pieces:2, unstitched, colour:grey, 4.5 metres",TRUE,Size,One size,MEN-WASH-W-1,3150,,https://example.com/images/men-wash-wear-grey.jpg,,,,active
+block-print-dupatta,Block Print Dupatta,<p>dupatta</p>,Noor Apparel,Accessories,"fabric:cotton, block print, colour:mustard, 2.5 metres",TRUE,Size,One size,BLOCK-PRIN-1,1450,,https://example.com/images/block-print-dupatta.jpg,,,,active
+pearl-clutch-bag,Pearl Clutch Bag,<p>clutch</p>,Noor Apparel,Accessories,"material:faux pearls, wedding, colour:white, chain strap included",TRUE,Size,One size,PEARL-CLUT-1,3990,4990,https://example.com/images/pearl-clutch-bag.jpg,,,,active

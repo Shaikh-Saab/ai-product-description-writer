@@ -1,0 +1,57 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Compare At Price,Image Src,Image Alt Text,SEO Title,SEO Description,Status
+rose-lawn-3pc,Rose Garden Lawn 3 Piece,"<h3>Effortless elegance, a timeless floral dream.</h3>
+<p>This three-piece lawn suit offers a delicate pink hue. It’s perfect for warm summer days and evenings.</p>
+<ul><li>Embroidered detailing adds a touch of sophistication.</li><li>Chiffon dupatta complements the lawn beautifully.</li><li>Designed for a light and airy feel.</li><li>Ideal for summer events and gatherings.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>lawn</td></tr><tr><td><strong>Pieces</strong></td><td>3</td></tr><tr><td><strong>Dupatta</strong></td><td>chiffon</td></tr><tr><td><strong>Colour</strong></td><td>pink</td></tr></table>
+<p><em>Styling tip: Pair with delicate sandals and a simple clutch for a polished look.</em></p>",Noor Apparel,Unstitched,"fabric:lawn, pieces:3, dupatta:chiffon, embroidered, summer, colour:pink",TRUE,Size,One size,ROSE-LAWN--1,4990,5990,https://example.com/images/rose-lawn-3pc.jpg,Pink Rose Garden Lawn 3 Piece – Embroidered Lawn Suit,Rose Garden Lawn 3 Piece | Noor Apparel,The Noor Apparel Rose Garden Lawn 3 Piece is an unstitched lawn suit featuring pink embroidery and a chiffon dupatta. Perfect for summer events.,active
+midnight-khaddar-2pc,Midnight Khaddar 2 Piece,"<h3>Embrace timeless elegance in navy blue.</h3>
+<p>This unstitched set offers a sophisticated look. Wear it during the winter season.</p>
+<ul><li>Khaddar - Perfect for warmth and comfort.</li><li>Printed - Adds a subtle, stylish detail.</li><li>2 Pieces - Provides versatility in styling.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>khaddar</td></tr><tr><td><strong>Pieces</strong></td><td>2</td></tr><tr><td><strong>Colour</strong></td><td>navy blue</td></tr></table>
+<p><em>Styling tip: Pair it with a simple, cream-colored shawl for a classic ensemble.</em></p>",Noor Apparel,Unstitched,"fabric:khaddar, pieces:2, winter, colour:navy blue, printed",TRUE,Size,One size,MIDNIGHT-K-1,3790,,https://example.com/images/midnight-khaddar-2pc.jpg,"Navy blue khaddar 2 piece set, printed design.",Midnight Khaddar 2 Piece Unstitched,"Noor Apparel Midnight Khaddar 2 Piece is an unstitched set crafted from khaddar fabric. Featuring a navy blue print, it’s ideal for winter wear.",active
+ivory-chiffon-formal,Ivory Chiffon Formal,"<h3>Timeless elegance for special occasions.</h3>
+<p>This ivory chiffon dress offers a delicate beauty. It is perfect for wedding celebrations.</p>
+<ul><li>Embroidered detailing showcases intricate hand work.</li><li>The lining provides a comfortable fit.</li><li>It is designed for wedding events.</li><li>It includes hand work.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>chiffon</td></tr><tr><td><strong>Colour</strong></td><td>ivory</td></tr><tr><td><strong>Sizes</strong></td><td>S, M, L</td></tr></table>
+<p><em>Styling tip: Pair it with delicate jewelry for a refined look.</em></p>",Noor Apparel,Formal,"fabric:chiffon, embroidered, hand work, wedding, colour:ivory, lining included",TRUE,Size,S,IVORY-CHIF-1,18500,,https://example.com/images/ivory-chiffon-formal.jpg,Ivory chiffon formal dress with embroidery.,Ivory Chiffon Formal | Noor Apparel,The Noor Apparel Ivory Chiffon Formal Dress features exquisite embroidered details and hand work.,active
+ivory-chiffon-formal,,,,,,,,M,IVORY-CHIF-2,18500,,,,,,
+ivory-chiffon-formal,,,,,,,,L,IVORY-CHIF-3,18500,,,,,,
+basic-cotton-kurta-black,Basic Cotton Kurta - Black,"<h3>Effortless elegance for any day.</h3>
+<p>This black kurta offers a classic silhouette. It’s perfect for relaxed moments.</p>
+<ul><li>Straight cut - creates a flattering and comfortable fit.</li><li>Cotton fabric - feels soft against the skin.</li><li>Everyday style - suitable for casual occasions.</li><li>Black colour - versatile and easy to coordinate.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>cotton</td></tr><tr><td><strong>Colour</strong></td><td>black</td></tr><tr><td><strong>Sizes</strong></td><td>XS, S, M, L, XL</td></tr></table>
+<p><em>Styling tip: Pair with simple trousers for a polished look.</em></p>",Noor Apparel,Ready to Wear,"fabric:cotton, everyday, colour:black, straight cut",TRUE,Size,XS,BASIC-COTT-1,2490,2990,https://example.com/images/basic-cotton-kurta-black.jpg,"Black cotton kurta, ready to wear.",Basic Cotton Kurta - Black | Noor Apparel,"The Noor Apparel Basic Cotton Kurta in black is a straight cut, everyday kurta made from cotton. Perfect for relaxed wear.",active
+basic-cotton-kurta-black,,,,,,,,S,BASIC-COTT-2,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,M,BASIC-COTT-3,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,L,BASIC-COTT-4,2490,2990,,,,,
+basic-cotton-kurta-black,,,,,,,,XL,BASIC-COTT-5,2490,2990,,,,,
+sunset-printed-shirt,Sunset Printed Shirt,"<h3>Embrace the warmth of the day.</h3>
+<p>This shirt offers a vibrant orange hue. It’s perfect for a relaxed summer look.</p>
+<ul><li>Printed design – adds a touch of artistry to your outfit.</li><li>Summer style – ideal for warm weather days.</li><li>One piece – simplifies your wardrobe.</li><li>Orange colour – creates a cheerful and inviting appearance.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>linen</td></tr><tr><td><strong>Colour</strong></td><td>orange</td></tr><tr><td><strong>Sizes</strong></td><td>S, M, L</td></tr></table>
+<p><em>Styling tip: Pair it with light-wash trousers for a complete summer ensemble.</em></p>",Noor Apparel,Ready to Wear,"fabric:linen, printed, colour:orange, summer, 1 piece",TRUE,Size,S,SUNSET-PRI-1,2990,,https://example.com/images/sunset-printed-shirt.jpg,"Orange linen sunset printed shirt, summer style.",Sunset Printed Shirt | Noor Apparel,"The Noor Apparel Sunset Printed Shirt is a vibrant orange linen shirt with a printed design, perfect for a summer look.",active
+sunset-printed-shirt,,,,,,,,M,SUNSET-PRI-2,2990,,,,,,
+sunset-printed-shirt,,,,,,,,L,SUNSET-PRI-3,2990,,,,,,
+emerald-velvet-shawl,Emerald Velvet Shawl,<p>shawl</p>,Noor Apparel,Accessories,"fabric:velvet, winter, colour:emerald green, embroidered border",TRUE,Size,One size,EMERALD-VE-1,6500,,https://example.com/images/emerald-velvet-shawl.jpg,,,,active
+kids-eid-frock-pink,Kids Eid Frock - Pink,"<h3>Celebrate Eid with Graceful Style.</h3>
+<p>This pink frock is perfect for special occasions. It’s beautifully embroidered for a festive look.</p>
+<ul><li>Eid Frock - Designed for girls.</li><li>Cotton silk fabric offers a comfortable feel.</li><li>Embroidered details add a touch of elegance.</li><li>Suitable for 3 to 8 years old.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>cotton silk</td></tr><tr><td><strong>Age</strong></td><td>3-8 years</td></tr><tr><td><strong>Colour</strong></td><td>pink</td></tr><tr><td><strong>Sizes</strong></td><td>3-4Y, 5-6Y, 7-8Y</td></tr></table>
+<p><em>Styling tip: Pair it with delicate sandals for a complete look.</em></p>",Noor Apparel,Kids,"fabric:cotton silk, eid, age:3-8 years, colour:pink, embroidered",TRUE,Size,3-4Y,KIDS-EID-F-1,3290,,https://example.com/images/kids-eid-frock-pink.jpg,"Pink Kids Eid Frock, Embroidered, Festive Style",Kids Eid Frock - Pink by Noor Apparel,"The Kids Eid Frock by Noor Apparel is a beautiful pink cotton silk frock, expertly embroidered for special occasions. Perfect for girls aged 3-8 years.",active
+kids-eid-frock-pink,,,,,,,,5-6Y,KIDS-EID-F-2,3290,,,,,,
+kids-eid-frock-pink,,,,,,,,7-8Y,KIDS-EID-F-3,3290,,,,,,
+men-wash-wear-grey,Men's Wash & Wear Suit - Grey,"<h3>Effortless Style, Tailored to Perfection.</h3>
+<p>This grey suit offers a classic silhouette. It’s ideal for formal occasions.</p>
+<ul><li>Unstitched - Allows for a personalized fit.</li><li>4.5 metres - Provides ample tailoring options.</li><li>Wash and wear - Designed for ease of care.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>wash and wear</td></tr><tr><td><strong>Pieces</strong></td><td>2</td></tr><tr><td><strong>Colour</strong></td><td>grey</td></tr></table>
+<p><em>Styling tip: Pair with a crisp white shirt for a sophisticated look.</em></p>",Noor Apparel,Men,"fabric:wash and wear, pieces:2, unstitched, colour:grey, 4.5 metres",TRUE,Size,One size,MEN-WASH-W-1,3150,,https://example.com/images/men-wash-wear-grey.jpg,"Grey men’s suit, formal wear.",Men's Wash & Wear Suit - Grey | Noor Apparel,"The Noor Apparel Men’s Wash & Wear Suit is a grey, unstitched suit offering a timeless style.",active
+block-print-dupatta,Block Print Dupatta,"<h3>Timeless elegance, effortlessly draped.</h3>
+<p>This dupatta offers a classic silhouette. It’s perfect for a sophisticated look.</p>
+<ul><li>Block print – Creates a unique, artisanal design.</li><li>2.5 metres – Provides ample coverage and versatility.</li><li>Mustard colour – Adds a warm, subtle tone to any outfit.</li></ul>
+<table><tr><td><strong>Fabric</strong></td><td>cotton</td></tr><tr><td><strong>Colour</strong></td><td>mustard</td></tr></table>
+<p><em>Styling tip: Pair it with a simple kurta for a refined ensemble.</em></p>",Noor Apparel,Accessories,"fabric:cotton, block print, colour:mustard, 2.5 metres",TRUE,Size,One size,BLOCK-PRIN-1,1450,,https://example.com/images/block-print-dupatta.jpg,"Mustard colour block print dupatta, traditional accessory.",Block Print Dupatta | Noor Apparel,The Noor Apparel Block Print Dupatta is crafted from cotton in a beautiful mustard colour. This accessory features a traditional block print design.,active
+pearl-clutch-bag,Pearl Clutch Bag,"<h3>Timeless elegance for special occasions.</h3>
+<p>This clutch exudes a delicate beauty. It’s perfect for moments that require a touch of sophistication.</p>
+<ul><li>White faux pearls - adds a classic and radiant element.</li><li>Chain strap included - allows for comfortable carrying.</li><li>Wedding - suitable for celebratory events.</li><li>Clutch - a versatile accessory for any gathering.</li></ul>
+<table><tr><td><strong>Material</strong></td><td>faux pearls</td></tr><tr><td><strong>Colour</strong></td><td>white</td></tr></table>
+<p><em>Styling tip: Pair it with a flowing gown for a truly romantic look.</em></p>",Noor Apparel,Accessories,"material:faux pearls, wedding, colour:white, chain strap included",TRUE,Size,One size,PEARL-CLUT-1,3990,4990,https://example.com/images/pearl-clutch-bag.jpg,"White Pearl Clutch Bag, elegant accessory.",Pearl Clutch Bag | Noor Apparel,The Noor Apparel Pearl Clutch Bag is crafted from faux pearls and features a chain strap. A beautiful accessory for weddings and special events.,active
