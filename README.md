@@ -1,5 +1,7 @@
 # AI Product Description Writer for Shopify
 
+**▶ Live demo:** [shaikhsaab-shopify-copywriter.streamlit.app](https://shaikhsaab-shopify-copywriter.streamlit.app). Runs in your browser with demo data, no install needed.
+
 Upload a Shopify product export and get back **SEO product descriptions, meta titles, meta descriptions and image alt text** as a file you can import straight back into Shopify.
 
 Most small clothing stores have product pages that say "3 pc lawn suit" or nothing at all. That hurts Google rankings and conversions. This tool rewrites the whole catalogue in minutes, and it **won't invent details**: every fabric, number and quality claim in the copy is checked in code against your product data.
