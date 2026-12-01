@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 from pathlib import Path
 
@@ -17,7 +18,7 @@ import pandas as pd
 import requests
 
 HERE = Path(__file__).parent
-OLLAMA = "http://127.0.0.1:11434/api/chat"
+OLLAMA = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434/api/chat")
 MODEL = "gemma3:4b"
 
 MATERIALS = ["lawn", "chiffon", "cotton", "silk", "linen", "khaddar", "velvet", "organza", "georgette", "net",

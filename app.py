@@ -1,9 +1,11 @@
 """Streamlit app: upload a Shopify product export, get SEO product copy back as a ready-to-import CSV."""
 import io
+import json
 import re
 from pathlib import Path
 
 import pandas as pd
+import requests
 import streamlit as st
 
 import writer
@@ -56,8 +58,26 @@ c3.markdown(f"<div class='kpi'><div class='v'>{sum(not str(r).strip() for r in d
             "<div class='l'>missing a meta description</div></div>", unsafe_allow_html=True)
 st.write("")
 
+@st.cache_data(ttl=60)
+def model_online() -> bool:
+    try:
+        return requests.get(writer.OLLAMA.replace("/api/chat", "/api/tags"), timeout=2).ok
+    except requests.RequestException:
+        return False
+
+
+online = model_online()
+if not online:
+    st.warning("Live demo mode: the AI model runs locally, so here you see results it produced for the demo store "
+               "(same code, same checks). Run the app on your own PC with Ollama to write your own products.")
+
 key = (up.name if up else "demo", tone, voice, tuple(pick))
-if st.button(f"✨ Write {len(chosen)} descriptions", type="primary", disabled=not chosen):
+if st.button(f"✨ Write {len(chosen)} descriptions", type="primary", disabled=not chosen or (not online and up is not None)):
+    if not online:
+        saved = json.loads((HERE / "demo" / "demo_results.json").read_text(encoding="utf-8"))[tone]
+        st.session_state.results = [r for r in saved if r["title"] in pick]
+        st.session_state.key = key
+        st.rerun()
     bar, results = st.progress(0.0, "Starting…"), []
     for i, p in enumerate(chosen, 1):
         bar.progress((i - 1) / len(chosen), f"Writing {p['title']} ({i}/{len(chosen)})")
